@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saffron Reach — Lanterns of the Wide Vale</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Saffron Reach open world game"></canvas>
+  <section id="title-card" aria-label="Game title and controls">
+    <p class="eyebrow">AN OPEN-WORLD LANTERN JOURNEY</p>
+    <h1>Saffron Reach</h1>
+    <p class="subtitle">Lanterns of the Wide Vale</p>
+    <p class="blurb">Cross meadow, pinewood, dunes and snow on foot or by sail-cart.
+      Follow the dotted route, meet the vale folk, gather star shards and relight
+      the five beacons before the Festival of Returning Light.</p>
+    <button id="start-button" type="button">Begin the journey</button>
+    <p class="keys">WASD / arrows move &nbsp;·&nbsp; mouse aims your lantern &nbsp;·&nbsp; E talk, ride, light<br>
+      Shift sprint &nbsp;·&nbsp; M world map &nbsp;·&nbsp; J journal &nbsp;·&nbsp; F lantern &nbsp;·&nbsp; click sets a waypoint</p>
+  </section>
+  <div id="toast" role="status"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+<!-- Saffron Reach runs entirely from these static files: no network, no build step. -->
+</body>
+</html>
